@@ -1,0 +1,16 @@
+body { font-family: Arial, sans-serif;
+      margin: 20px; background:#f7f7f7;
+       color:#222; 
+    }
+header h1 { font-size:1.6rem;
+     margin-bottom:10px;
+     }
+img { border-radius:8px; 
+    display:block; 
+    margin-bottom:10px; 
+}
+main { background:white;
+     padding:16px;
+      border-radius:8px;
+       max-width:600px;
+     }
